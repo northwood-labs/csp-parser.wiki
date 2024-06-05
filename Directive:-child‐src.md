@@ -32,7 +32,10 @@ child-src https:
 
 ## Fallbacks
 
-:white_check_mark: `child-src` will fallback to `default-src` if it is undefined.
+:white_check_mark: `child-src` will fallback to `default-src` if it is undefined. UNLESS `worker-src` is being evaluated, in which case it will fallback to `script-src`.
+
+* [[ default-src | Directive: default-src ]]
+  * [[ child-src | Directive: child-src ]]
 
 ## Possible errors
 
