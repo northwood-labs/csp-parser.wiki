@@ -1,6 +1,6 @@
 ## Overview
 
-The HTTP [Content-Security-Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy) `base-uri` directive restricts the URLs which can be used in a document's [&lt;base&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base) element.
+The `base-uri` directive restricts the URLs that can be used to specify the document's [&lt;base&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base) element.
 
 * If this directive is defined, the user agent will use the value in the [&lt;base&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base) element.
 * If this value is absent, then any URI is allowed.

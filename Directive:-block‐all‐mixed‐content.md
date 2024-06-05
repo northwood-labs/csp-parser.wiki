@@ -3,9 +3,10 @@
 > [!CAUTION]
 > **Obsolete:** This feature is no longer recommended. This directive is marked as obsolete in the specification: all mixed content is now blocked if it can't be autoupgraded. Use [[ upgrade‐insecure‐requests | Directive: upgrade‐insecure‐requests ]] instead. \[[MIXED-CONTENT-STRICT]\]
 
-This is an _extension_ to CSP, which is defined in [W3C: Mixed Content].
+> [!NOTE]
+> This is an _extension_ to CSP, which is defined in [W3C: Mixed Content].
 
-The HTTP [Content-Security-Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy) (CSP) `block-all-mixed-content` directive prevents loading any assets over HTTP when the page uses HTTPS.
+The `block-all-mixed-content` directive prevents loading any assets over HTTP when the page uses HTTPS.
 
 All [mixed content](https://developer.mozilla.org/en-US/docs/Web/Security/Mixed_content) resource requests are blocked, including both active and passive mixed content. This also applies to [&lt;iframe&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe) documents, ensuring the entire page is mixed content-free.
 
