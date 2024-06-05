@@ -9,27 +9,27 @@ The HTTP [Content-Security-Policy](https://developer.mozilla.org/en-US/docs/Web/
 
 Accepts one or more schemes or hosts, the `'self'` keyword, or the `'none'` keyword.
 
-```http
+```formatted
 base-uri 'none'
 ```
 
-```http
+```formatted
 base-uri 'self'
 ```
 
-```http
+```formatted
 base-uri example.com
 ```
 
-```http
+```formatted
 base-uri example.com example.org
 ```
 
-```http
+```formatted
 base-uri https://*.example.com
 ```
 
-```http
+```formatted
 base-uri https:
 ```
 
