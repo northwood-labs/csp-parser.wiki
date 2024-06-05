@@ -1,6 +1,6 @@
 ### Legend
 
-* :test_tube: Experimental
+* :test_tube: Experimental; limited support
 * :no_entry_sign: Deprecated or obsolete
 
 ### Directives
