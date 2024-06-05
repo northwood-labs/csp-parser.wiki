@@ -33,6 +33,8 @@ directive-name  = "base-uri"
 directive-value = serialized-source-list
 ```
 
+See [[ ABNF: serialized‐source‐list ]]
+
 ### Type
 
 * [source-list](https://www.w3.org/TR/CSP2/#source_list) in CSP2
