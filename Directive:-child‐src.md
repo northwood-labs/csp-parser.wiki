@@ -2,6 +2,11 @@
 
 The `child-src` directive governs the creation of nested browsing contexts (e.g., [&lt;frame&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/frame) and [&lt;iframe&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe)) as well as `Worker` execution contexts.
 
+Required reading:
+
+* [Can I use `child-src`?]
+* [MDN Web Docs reference]
+
 ## Usage examples
 
 Accepts one or more schemes or hosts, the `'self'` keyword, or the `'none'` keyword.
@@ -70,9 +75,13 @@ See [[ ABNF: serialized‐source‐list ]]
 
 ## References
 
-* [CSP Level 2 reference](https://www.w3.org/TR/CSP2/#directive-child-src)
-* [CSP Level 3 reference](https://www.w3.org/TR/2024/WD-CSP3-20240424/#directive-child-src)
-* [MDN Web Docs reference](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/child-src)
-* [Can I use child-src?](https://caniuse.com/mdn-http_headers_content-security-policy_child-src)
+* [CSP Level 2 reference]
+* [CSP Level 3 reference]
+* [MDN Web Docs reference]
+* [Can I use child-src?]
 
+[Can I use `child-src`?]: https://caniuse.com/mdn-http_headers_content-security-policy_child-src
+[CSP Level 2 reference]: https://www.w3.org/TR/CSP2/#directive-child-src
+[CSP Level 3 reference]: https://www.w3.org/TR/2024/WD-CSP3-20240424/#directive-child-src
 [CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240424/
+[MDN Web Docs reference]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/child-src
