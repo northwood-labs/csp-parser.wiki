@@ -37,6 +37,13 @@ child-src https:
 * [[ default‐src | Directive: default‐src ]]
   * [[ child‐src | Directive: child‐src ]]
 
+…or…
+
+* [[ default‐src | Directive: default‐src ]]
+  * [[ script‐src | Directive: script‐src ]]
+    * [[ child‐src | Directive: child‐src ]]
+      * [[ worker‐src | Directive: worker‐src ]]
+
 ## Possible errors
 
 > [ERROR] directive `child-src` has an invalid value
