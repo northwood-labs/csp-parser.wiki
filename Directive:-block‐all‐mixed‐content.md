@@ -13,7 +13,7 @@ All [mixed content](https://developer.mozilla.org/en-US/docs/Web/Security/Mixed_
 
 It is either on or off. It has no value.
 
-```http
+```formatted
 block-all-mixed-content
 ```
 
