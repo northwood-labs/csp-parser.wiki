@@ -7,38 +7,38 @@ The `child-src` directive governs the creation of nested browsing contexts (e.g.
 Accepts one or more schemes or hosts, the `'self'` keyword, or the `'none'` keyword.
 
 ```formatted
-base-uri 'none'
+child-src 'none'
 ```
 
 ```formatted
-base-uri 'self'
+child-src 'self'
 ```
 
 ```formatted
-base-uri example.com
+child-src example.com
 ```
 
 ```formatted
-base-uri example.com example.org
+child-src example.com example.org
 ```
 
 ```formatted
-base-uri https://*.example.com
+child-src https://*.example.com
 ```
 
 ```formatted
-base-uri https:
+child-src https:
 ```
 
 ## Fallbacks
 
-:x: `base-uri` **does not** fallback to `default-src`.
+:white_check_mark: `child-src` will fallback to `default-src` if it is undefined.
 
 ## Possible errors
 
-> [ERROR] directive `base-uri` has an invalid value
+> [ERROR] directive `child-src` has an invalid value
 
-Possible allowed values for `base-uri` are:
+Possible allowed values for `child-src` are:
 
 1. `'none'`
 1. A scheme like `https:`
@@ -54,7 +54,7 @@ This error message means that the value does not match expected/correct patterns
 ### ABNF ([CSP3])
 
 ```abnf
-directive-name  = "base-uri"
+directive-name  = "child-src"
 directive-value = serialized-source-list
 ```
 
@@ -67,10 +67,9 @@ See [[ ABNF: serialized‐source‐list ]]
 
 ## References
 
-* [CSP Level 2 reference](https://www.w3.org/TR/CSP2/#directive-base-uri)
-* [CSP Level 3 reference](https://www.w3.org/TR/2024/WD-CSP3-20240424/#directive-base-uri)
-* [MDN Web Docs reference](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/base-uri)
-* [HTML &lt;base&gt; element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base)
-* [Can I use base-uri?](https://caniuse.com/mdn-http_headers_content-security-policy_base-uri)
+* [CSP Level 2 reference](https://www.w3.org/TR/CSP2/#directive-child-src)
+* [CSP Level 3 reference](https://www.w3.org/TR/2024/WD-CSP3-20240424/#directive-child-src)
+* [MDN Web Docs reference](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/child-src)
+* [Can I use child-src?](https://caniuse.com/mdn-http_headers_content-security-policy_child-src)
 
 [CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240424/
