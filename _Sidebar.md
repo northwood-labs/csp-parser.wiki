@@ -5,7 +5,7 @@
 
 ### Directives
 
-* [[ base‐uri | Directive: base‐uri ]]
+* [[ base‐uri | Directive: base-uri ]]
 * [[ block‐all‐mixed‐content | Directive: block‐all‐mixed‐content ]] :no_entry_sign:
 * [[ child‐src | Directive: child‐src ]]
 * [[ connect‐src | Directive: connect‐src ]]
