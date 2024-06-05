@@ -44,8 +44,8 @@ child-src https:
 
 :white_check_mark: `child-src` will fallback to `default-src` if it is undefined.
 
-* [[ default‐src | Directive: default‐src ]]
-  * [[ child‐src | Directive: child‐src ]]
+* [[ default-src | Directive: default-src ]]
+  * [[ child-src | Directive: child-src ]]
 
 ## Possible errors
 
