@@ -37,7 +37,7 @@ child-src https:
 
 ## Fallbacks
 
-:white_check_mark: `child-src` will fallback to `default-src` if it is undefined. UNLESS `worker-src` is being evaluated, in which case it will fallback to `script-src`.
+:white_check_mark: `child-src` will fallback to `default-src` if it is undefined.
 
 * [[ default‐src | Directive: default‐src ]]
   * [[ child‐src | Directive: child‐src ]]
@@ -78,7 +78,7 @@ See [[ ABNF: serialized‐source‐list ]]
 * [CSP Level 2 reference]
 * [CSP Level 3 reference]
 * [MDN Web Docs reference]
-* [Can I use child-src?]
+* [Can I use `child-src`?]
 
 [Can I use `child-src`?]: https://caniuse.com/mdn-http_headers_content-security-policy_child-src
 [CSP Level 2 reference]: https://www.w3.org/TR/CSP2/#directive-child-src
