@@ -23,7 +23,7 @@
 * [[ prefetch‐src | Directive: prefetch‐src ]] :no_entry_sign:
 * [[ referrer | Directive: referrer ]] :no_entry_sign:
 * [[ report‐to | Directive: report‐to ]] :test_tube:
-* [[ report‐uri | Directive: report‐uri ]]
+* [[ report‐uri | Directive: report‐uri ]] :no_entry_sign:
 * [[ require‐trusted‐types‐for | Directive: require‐trusted‐types‐for ]] :test_tube:
 * [[ sandbox | Directive: sandbox ]]
 * [[ script‐src‐attr | Directive: script‐src‐attr ]]
