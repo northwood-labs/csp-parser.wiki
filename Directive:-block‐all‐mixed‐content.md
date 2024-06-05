@@ -1,7 +1,7 @@
 ## Overview
 
 > [!CAUTION]
-> **Obsolete:** This feature is no longer recommended. This directive is marked as obsolete in the specification: all mixed content is now blocked if it can't be autoupgraded. Use [[ upgrade‐insecure‐requests | Directive: upgrade‐insecure‐requests ]] instead. \[[MIXED-CONTENT-STRICT]\]
+> :no_entry_sign: **Obsolete:** This feature is no longer recommended. This directive is marked as obsolete in the specification: all mixed content is now blocked if it can't be autoupgraded. Use [[ upgrade‐insecure‐requests | Directive: upgrade‐insecure‐requests ]] instead. \[[MIXED-CONTENT-STRICT]\]
 
 This is an _extension_ to CSP, which is defined in [W3C: Mixed Content].
 
