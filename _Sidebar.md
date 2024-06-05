@@ -1,3 +1,8 @@
+### Legend
+
+* :test_tube: Experimental
+* :no_entry_sign: Deprecated or obsolete
+
 ### Directives
 
 * [[ base‐uri | Directive: base‐uri ]]
