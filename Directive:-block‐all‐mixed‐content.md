@@ -9,6 +9,14 @@ The HTTP [Content-Security-Policy](https://developer.mozilla.org/en-US/docs/Web/
 
 All [mixed content](https://developer.mozilla.org/en-US/docs/Web/Security/Mixed_content) resource requests are blocked, including both active and passive mixed content. This also applies to [&lt;iframe&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe) documents, ensuring the entire page is mixed content-free.
 
+## Usage examples
+
+It is either on or off. It has no value.
+
+```http
+block-all-mixed-content
+```
+
 ## Fallbacks
 
 :x: `block-all-mixed-content` **does not** fallback to `default-src`.

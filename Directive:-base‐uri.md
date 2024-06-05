@@ -5,6 +5,34 @@ The HTTP [Content-Security-Policy](https://developer.mozilla.org/en-US/docs/Web/
 * If this directive is defined, the user agent will use the value in the [&lt;base&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base) element.
 * If this value is absent, then any URI is allowed.
 
+## Usage examples
+
+Accepts one or more schemes or hosts, the `'self'` keyword, or the `'none'` keyword.
+
+```http
+base-uri 'none'
+```
+
+```http
+base-uri 'self'
+```
+
+```http
+base-uri example.com
+```
+
+```http
+base-uri example.com example.org
+```
+
+```http
+base-uri https://*.example.com
+```
+
+```http
+base-uri https:
+```
+
 ## Fallbacks
 
 :x: `base-uri` **does not** fallback to `default-src`.
