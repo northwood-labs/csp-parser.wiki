@@ -2,6 +2,8 @@
 
 The `child-src` directive governs the creation of nested browsing contexts (e.g., [&lt;frame&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/frame) and [&lt;iframe&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe)) as well as `Worker` execution contexts.
 
+**Affects:** [&lt;frame&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/frame); [&lt;iframe&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe); 
+
 Required reading:
 
 * [Can I use `child-src`?]
