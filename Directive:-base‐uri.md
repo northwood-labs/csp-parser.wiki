@@ -22,6 +22,8 @@ Possible allowed values for `base-uri` are:
 1. A nonce (although this is highly unusual)
 1. A `sha256` hash (although this is highly unusual)
 
+This error message means that the value does not match expected/correct patterns for any of these types.
+
 ## For developers
 
 ### ABNF ([CSP3])
