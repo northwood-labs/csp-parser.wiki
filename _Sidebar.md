@@ -1,36 +1,36 @@
 ### Directives
 
-* [[ base‐uri | Directive: base‐uri
-* [[ block‐all‐mixed‐content | Directive: block‐all‐mixed‐content
-* [[ child‐src | Directive: child‐src
-* [[ connect‐src | Directive: connect‐src
-* [[ default‐src | Directive: default‐src
-* [[ fenced‐frame‐src | Directive: fenced‐frame‐src
-* [[ font‐src | Directive: font‐src
-* [[ form‐action | Directive: form‐action
-* [[ frame‐ancestors | Directive: frame‐ancestors
-* [[ frame‐src | Directive: frame‐src
-* [[ img‐src | Directive: img‐src
-* [[ manifest‐src | Directive: manifest‐src
-* [[ media‐src | Directive: media‐src
-* [[ object‐src | Directive: object‐src
-* [[ plugin‐types | Directive: plugin‐types
-* [[ prefetch‐src | Directive: prefetch‐src
-* [[ referrer | Directive: referrer
-* [[ report‐to | Directive: report‐to
-* [[ report‐uri | Directive: report‐uri
-* [[ require‐trusted‐types‐for | Directive: require‐trusted‐types‐for
-* [[ sandbox | Directive: sandbox
-* [[ script‐src‐attr | Directive: script‐src‐attr
-* [[ script‐src‐elem | Directive: script‐src‐elem
-* [[ script‐src | Directive: script‐src
-* [[ style‐src‐attr | Directive: style‐src‐attr
-* [[ style‐src‐elem | Directive: style‐src‐elem
-* [[ style‐src | Directive: style‐src
-* [[ trusted‐types | Directive: trusted‐types
-* [[ upgrade‐insecure‐requests | Directive: upgrade‐insecure‐requests
-* [[ webrtc | Directive: webrtc
-* [[ worker‐src | Directive: worker‐src
+* [[ base‐uri | Directive: base‐uri ]]
+* [[ block‐all‐mixed‐content | Directive: block‐all‐mixed‐content ]]
+* [[ child‐src | Directive: child‐src ]]
+* [[ connect‐src | Directive: connect‐src ]]
+* [[ default‐src | Directive: default‐src ]]
+* [[ fenced‐frame‐src | Directive: fenced‐frame‐src ]]
+* [[ font‐src | Directive: font‐src ]]
+* [[ form‐action | Directive: form‐action ]]
+* [[ frame‐ancestors | Directive: frame‐ancestors ]]
+* [[ frame‐src | Directive: frame‐src ]]
+* [[ img‐src | Directive: img‐src ]]
+* [[ manifest‐src | Directive: manifest‐src ]]
+* [[ media‐src | Directive: media‐src ]]
+* [[ object‐src | Directive: object‐src ]]
+* [[ plugin‐types | Directive: plugin‐types ]]
+* [[ prefetch‐src | Directive: prefetch‐src ]]
+* [[ referrer | Directive: referrer ]]
+* [[ report‐to | Directive: report‐to ]]
+* [[ report‐uri | Directive: report‐uri ]]
+* [[ require‐trusted‐types‐for | Directive: require‐trusted‐types‐for ]]
+* [[ sandbox | Directive: sandbox ]]
+* [[ script‐src‐attr | Directive: script‐src‐attr ]]
+* [[ script‐src‐elem | Directive: script‐src‐elem ]]
+* [[ script‐src | Directive: script‐src ]]
+* [[ style‐src‐attr | Directive: style‐src‐attr ]]
+* [[ style‐src‐elem | Directive: style‐src‐elem ]]
+* [[ style‐src | Directive: style‐src ]]
+* [[ trusted‐types | Directive: trusted‐types ]]
+* [[ upgrade‐insecure‐requests | Directive: upgrade‐insecure‐requests ]]
+* [[ webrtc | Directive: webrtc ]]
+* [[ worker‐src | Directive: worker‐src ]]
 
 ### Headers
 
