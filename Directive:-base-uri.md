@@ -2,7 +2,7 @@
 
 The `base-uri` directive restricts the URLs that can be used to specify the document's [&lt;base&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base) element.
 
-**Affects:** HTML [&lt;base&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base) element.
+**Affects:** HTML [base] element.
 
 Required reading:
 
@@ -80,6 +80,7 @@ See [[ ABNF: serialized‐source‐list ]]
 * [HTML &lt;base&gt; element]
 * [Can I use `base-uri`?]
 
+[base]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
 [Can I use `base-uri`?]: https://caniuse.com/mdn-http_headers_content-security-policy_base-uri
 [CSP Level 2 reference]: https://www.w3.org/TR/CSP2/#directive-base-uri
 [CSP Level 3 reference]: https://www.w3.org/TR/2024/WD-CSP3-20240424/#directive-base-uri

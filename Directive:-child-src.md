@@ -2,7 +2,7 @@
 
 The `child-src` directive governs the creation of nested browsing contexts (e.g., [&lt;frame&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/frame) and [&lt;iframe&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe)) as well as `Worker` execution contexts.
 
-**Affects:** [&lt;frame&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/frame); [&lt;iframe&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe); 
+**Affects:** HTML [frame] and [iframe] elements, and [Web Workers] (in some browsers). However, Web Worker management should use [[ worker-src | Directive: worker-src]] for better control.
 
 Required reading:
 
@@ -86,4 +86,7 @@ See [[ ABNF: serialized‐source‐list ]]
 [CSP Level 2 reference]: https://www.w3.org/TR/CSP2/#directive-child-src
 [CSP Level 3 reference]: https://www.w3.org/TR/2024/WD-CSP3-20240424/#directive-child-src
 [CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240424/
+[frame]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/frame
+[iframe]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe
 [MDN Web Docs reference]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/child-src
+[Web Workers]: https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers
