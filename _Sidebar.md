@@ -1,5 +1,37 @@
 ### Directives
 
+* [[ Directive: base‐uri ]]
+* [[ Directive: block‐all‐mixed‐content ]]
+* [[ Directive: child‐src ]]
+* [[ Directive: connect‐src ]]
+* [[ Directive: default‐src ]]
+* [[ Directive: fenced‐frame‐src ]]
+* [[ Directive: font‐src ]]
+* [[ Directive: form‐action ]]
+* [[ Directive: frame‐ancestors ]]
+* [[ Directive: frame‐src ]]
+* [[ Directive: img‐src ]]
+* [[ Directive: manifest‐src ]]
+* [[ Directive: media‐src ]]
+* [[ Directive: object‐src ]]
+* [[ Directive: plugin‐types ]]
+* [[ Directive: prefetch‐src ]]
+* [[ Directive: referrer ]]
+* [[ Directive: report‐to ]]
+* [[ Directive: report‐uri ]]
+* [[ Directive: require‐trusted‐types‐for ]]
+* [[ Directive: sandbox ]]
+* [[ Directive: script‐src‐attr ]]
+* [[ Directive: script‐src‐elem ]]
+* [[ Directive: script‐src ]]
+* [[ Directive: style‐src‐attr ]]
+* [[ Directive: style‐src‐elem ]]
+* [[ Directive: style‐src ]]
+* [[ Directive: trusted‐types ]]
+* [[ Directive: upgrade‐insecure‐requests ]]
+* [[ Directive: webrtc ]]
+* [[ Directive: worker‐src ]]
+
 ### Headers
 
 ### ABNF
