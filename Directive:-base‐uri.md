@@ -1,17 +1,26 @@
 ## Overview
 
-The HTTP [Content-Security-Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy) `base-uri` directive restricts the URLs which can be used in a document's [<base>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base) element.
+The HTTP [Content-Security-Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy) `base-uri` directive restricts the URLs which can be used in a document's [&lt;base&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base) element.
 
 * If this directive is defined, the user agent will use the value in the [&lt;base&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base) element.
 * If this value is absent, then any URI is allowed.
 
 ## Fallbacks
 
-`base-uri` **does not** fallback to `default-src`.
+:x: `base-uri` **does not** fallback to `default-src`.
 
 ## Possible errors
 
 > [ERROR] directive `base-uri` has an invalid value
+
+Possible allowed values for `base-uri` are:
+
+1. `'none'`
+1. A scheme like `https:`
+1. A host like `example.com`
+1. A keyword like `'self'`
+1. A nonce (although this is highly unusual)
+1. A `sha256` hash (although this is highly unusual)
 
 ## For developers
 
