@@ -4,6 +4,23 @@ The `connect-src` directive restricts the URLs which can be loaded using script 
 
 **Affects:** [fetch()], [XMLHttpRequest]; [WebSocket]; [EventSource]; [&lt;a ping&gt;]; the [navigator.sendBeacon()] method.
 
+<!--
+Safari 16: https://wpt.fyi/results/content-security-policy/connect-src/connect-src-websocket-self.sub.html?label=stable&label=master&max-count=1&to=2022-09-14T00%3A00%3A00.000Z
+
+Chrome 71: https://wpt.fyi/results/content-security-policy/connect-src/connect-src-websocket-self.sub.html?label=stable&label=master&max-count=1&to=2018-12-06T00%3A00%3A00.000Z
+
+Firefox: https://wpt.fyi/results/content-security-policy/connect-src/connect-src-websocket-self.sub.html?label=experimental&label=master&max-count=1&to=2018-09-19T00%3A00%3A00.000Z
+-->
+
+> [!NOTE]
+> Older versions of Chrome and Safari [had an issue](https://github.com/w3c/webappsec-csp/issues/7) where `connect-src: 'self'` did not cover WebSockets (`ws:` and `wss:`) when the page was served over `https:`. This was fixed in [Chrome 71](https://chromium.googlesource.com/chromium/src/+log/71.0.3554.4..71.0.3559.6?pretty=fuller&n=10000) (2018), [Safari Technology Preview 145](https://developer.apple.com/documentation/safari-technology-preview-release-notes/stp-release-145#Content-Security-Policy) (2022), and [Safari 16](https://webkit.org/blog/13152/webkit-features-in-safari-16-0/) (2022).
+>
+> If you need to support those older browsers, work around this by including `wss:` and the specific domain (replacing `example.com` with your own domain).
+>
+> ```formatted
+> connect-src 'self' wss://example.com ws://example.com
+> ```
+
 Required reading:
 
 * [Can I use `connect-src`?]
