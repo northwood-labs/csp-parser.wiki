@@ -1,8 +1,8 @@
 ## Overview
 
-The `media-src` directive specifies valid sources of images and favicons.
+The `media-src` directive specifies valid sources for loading media using the <[audio]> and <[video]> elements.
 
-**Affects:** <[img]>; <[link rel=icon]>; <[picture]> → <[source]>
+**Affects:** <[audio]> and <[video]>, along with their nested <[source]> and <[track]> elements.
 
 Required reading:
 
@@ -82,12 +82,12 @@ See [[ ABNF: serialized-source-list ]]
 * [MDN Web Docs reference]
 * [Can I use `media-src`?]
 
+[audio]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/audio
 [Can I use `media-src`?]: https://caniuse.com/mdn-http_headers_content-security-policy_media-src
 [CSP Level 2 reference]: https://www.w3.org/TR/CSP2/#directive-media-src
 [CSP Level 3 reference]: https://www.w3.org/TR/2024/WD-CSP3-20240424/#directive-media-src
 [CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240424/
-[img]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img
 [MDN Web Docs reference]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/media-src
-[link rel=icon]: https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/rel#icon
-[picture]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/picture
 [source]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/source
+[track]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/track
+[video]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video
