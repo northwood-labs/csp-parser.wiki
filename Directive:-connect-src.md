@@ -13,7 +13,7 @@ Firefox: https://wpt.fyi/results/content-security-policy/connect-src/connect-src
 -->
 
 > [!NOTE]
-> Older versions of Chrome and Safari [had an issue](https://github.com/w3c/webappsec-csp/issues/7) where `connect-src: 'self'` did not cover WebSockets (`ws:` and `wss:`) when the page was served over `https:`. This was fixed in [Chrome 71](https://chromium.googlesource.com/chromium/src/+log/71.0.3554.4..71.0.3559.6?pretty=fuller&n=10000) (2018), [Safari Technology Preview 145](https://developer.apple.com/documentation/safari-technology-preview-release-notes/stp-release-145#Content-Security-Policy) (2022), and [Safari 16](https://webkit.org/blog/13152/webkit-features-in-safari-16-0/) (2022).
+> Older versions of Chrome and Safari [had an issue](https://github.com/w3c/webappsec-csp/issues/7) where `connect-src: 'self'` did not cover WebSockets (`ws:` and `wss:`) when the page was served over `https:`. This was fixed in [Chrome 71](https://chromium.googlesource.com/chromium/src/+log/71.0.3554.4..71.0.3559.6?pretty=fuller&n=10000) (Sept 2018), [Safari Technology Preview 144](https://webkit.org/blog/12629/release-notes-for-safari-technology-preview-145/) (May 2022), and [Safari 16](https://webkit.org/blog/13152/webkit-features-in-safari-16-0/) (Sept 2022).
 >
 > If you need to support those older browsers, work around this by including `wss:` and the specific domain (replacing `example.com` with your own domain).
 >
