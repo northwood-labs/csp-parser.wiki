@@ -2,7 +2,7 @@
 
 The `connect-src` directive restricts the URLs which can be loaded using script interfaces.
 
-**Affects:** [fetch()], [XMLHttpRequest]; [WebSocket]; [EventSource]; [&lt;a ping&gt;]; the [navigator.sendBeacon()] method.
+**Affects:** [fetch()], [XMLHttpRequest]; [WebSocket]; [EventSource]; <[a ping]>; the [navigator.sendBeacon()] method.
 
 <!--
 Safari 16: https://wpt.fyi/results/content-security-policy/connect-src/connect-src-websocket-self.sub.html?label=stable&label=master&max-count=1&to=2022-09-14T00%3A00%3A00.000Z
@@ -99,7 +99,7 @@ See [[ ABNF: serialized‐source‐list ]]
 * [MDN Web Docs reference]
 * [Can I use `connect-src`?]
 
-[&lt;a ping&gt;]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#ping
+[a ping]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#ping
 [Can I use `connect-src`?]: https://caniuse.com/mdn-http_headers_content-security-policy_connect-src
 [CSP Level 2 reference]: https://www.w3.org/TR/CSP2/#directive-connect-src
 [CSP Level 3 reference]: https://www.w3.org/TR/2024/WD-CSP3-20240424/#directive-connect-src

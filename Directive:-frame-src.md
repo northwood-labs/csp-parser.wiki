@@ -5,7 +5,7 @@ The `frame-src` directive specifies valid sources for nested browsing contexts l
 > [!NOTE]
 > `frame-src` allows you to specify where iframes in a page may be loaded from. This differs from [[ frame-ancestors | Directive: frame-ancestors ]], which allows you to specify what parent source may embed a page.
 
-**Affects:** [frame] and [iframe]
+**Affects:** <[frame]> and <[iframe]>
 
 Required reading:
 

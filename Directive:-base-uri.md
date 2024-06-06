@@ -1,8 +1,8 @@
 ## Overview
 
-The `base-uri` directive restricts the URLs that can be used to specify the document's [&lt;base&gt;](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base) element.
+The `base-uri` directive restricts the URLs that can be used to specify the document's [base] element.
 
-**Affects:** HTML [base] element.
+**Affects:** <[base]>
 
 Required reading:
 

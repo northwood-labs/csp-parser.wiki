@@ -2,7 +2,7 @@
 
 The `child-src` directive governs the creation of nested browsing contexts (e.g., [frame] and [iframe]) as well as `Worker` execution contexts.
 
-**Affects:** HTML [frame] and [iframe] elements, and [Web Workers] (in some browsers).
+**Affects:** <[frame]> and <[iframe]> elements; [Web Workers] (in some browsers).
 
 > [!NOTE]
 > Web Worker management should use [[ worker-src | Directive: worker-src]] for better control.
