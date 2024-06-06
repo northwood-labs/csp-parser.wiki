@@ -85,7 +85,7 @@ directive-name  = "connect-src"
 directive-value = serialized-source-list
 ```
 
-See [[ ABNF: serialized‐source‐list ]]
+See [[ ABNF: serialized-source-list ]]
 
 ### Type
 

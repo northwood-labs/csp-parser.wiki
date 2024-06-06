@@ -67,7 +67,7 @@ directive-name  = "default-src"
 directive-value = serialized-source-list
 ```
 
-See [[ ABNF: serialized‐source‐list ]]
+See [[ ABNF: serialized-source-list ]]
 
 ### Type
 

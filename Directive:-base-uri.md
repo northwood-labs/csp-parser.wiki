@@ -65,7 +65,7 @@ directive-name  = "base-uri"
 directive-value = serialized-source-list
 ```
 
-See [[ ABNF: serialized‐source‐list ]]
+See [[ ABNF: serialized-source-list ]]
 
 ### Type
 

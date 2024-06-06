@@ -71,7 +71,7 @@ directive-name  = "child-src"
 directive-value = serialized-source-list
 ```
 
-See [[ ABNF: serialized‐source‐list ]]
+See [[ ABNF: serialized-source-list ]]
 
 ### Type
 

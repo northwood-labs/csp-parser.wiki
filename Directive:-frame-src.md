@@ -72,7 +72,7 @@ directive-name  = "frame-src"
 directive-value = serialized-source-list
 ```
 
-See [[ ABNF: serialized‐source‐list ]]
+See [[ ABNF: serialized-source-list ]]
 
 ### Type
 
