@@ -33,7 +33,7 @@ frame-src example.com example.org
 ```
 
 ```formatted
-frame-src https://fonts.google.com
+frame-src https://*.example.com
 ```
 
 ```formatted

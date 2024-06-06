@@ -30,7 +30,7 @@ img-src example.com example.org
 ```
 
 ```formatted
-img-src https://fonts.google.com
+img-src https://*.example.com
 ```
 
 ```formatted
@@ -39,7 +39,7 @@ img-src https:
 
 ## Fallbacks
 
-:white_check_mark: `img-src` will fallback to `child-src`, which will fallback to `default-src` if it is undefined.
+:white_check_mark: `img-src` will fallback to `default-src` if it is undefined.
 
 * [[ default-src | Directive: default-src ]]
   * [[ img-src | Directive: img-src ]]
