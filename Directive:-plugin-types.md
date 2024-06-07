@@ -9,7 +9,7 @@
 >
 > Apple removed support for everything except for Adobe Flash from Safari 12 in 2018, and removed all NSAPI support from Safari 14 in September 2020.
 
-The `plugin-types` directive was meant to be paired with the `object-src` directive to restrict which plugin media types (née mime types) could be embedded in <[object]>, <[embed]>, and <[applet]> HTML elements.
+The `plugin-types` directive was meant to be paired with the [[ object-src | Directive: object-src ]] directive to restrict which plugin media types (née mime types) could be embedded in <[object]>, <[embed]>, and <[applet]> HTML elements.
 
 Instantiation of <[object]>, <[embed]>, and <[applet]> HTML elements will fail if:
 
