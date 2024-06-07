@@ -1,6 +1,8 @@
 ## Overview
 
-The `object-src` directive specifies valid sources for the <[object]>, <[embed]>, and <[applet]> elements.
+The `object-src` directive specifies valid sources for the <[object]>, <[embed]>, and <[applet]> elements. This was originally paired with [[ plugin-types | Directive: plugin-types ]] to determine which media types (née mime types) were permitted.
+
+As of 2023, no browser supports traditional _plugins_ anymore (browser "extensions" are a completely different thing). However, browsers continue have support for the [PDF format], which _used to_ require a plugin. If PDF files can be displayed inline then `application/pdf` and `text/pdf` content is allowed, as per the [HTML specification][html-spec-plugins].
 
 > [!CAUTION]
 > Elements controlled by `object-src` are perhaps coincidentally considered legacy HTML elements and aren't receiving new standardized features (such as the security attributes sandbox or allow for <[iframe]>). Therefore it is recommended to restrict this by explicitly setting `object-src 'none'`.
@@ -94,3 +96,5 @@ See [[ ABNF: serialized-source-list ]]
 [iframe]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe
 [MDN Web Docs reference]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/object-src
 [object]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/object
+[PDF format]: https://en.wikipedia.org/wiki/PDF
+[html-spec-plugins]: https://html.spec.whatwg.org/multipage/system-state.html#pdf-viewer-plugin-objects
