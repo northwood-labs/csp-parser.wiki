@@ -42,7 +42,7 @@ prefetch-src https:
 
 ## Fallbacks
 
-:white_check_mark: `prefetch-src` will fallback to `child-src`, which will fallback to `default-src` if it is undefined.
+:white_check_mark: `prefetch-src` will fallback to `default-src` if it is undefined.
 
 * [[ default-src | Directive: default-src ]]
   * [[ prefetch-src | Directive: prefetch-src ]]
@@ -80,12 +80,10 @@ See [[ ABNF: serialized-source-list ]]
 
 ## References
 
-* [CSP Level 3 reference]
 * [MDN Web Docs reference]
 * [Can I use `prefetch-src`?]
 
 [Can I use `prefetch-src`?]: https://caniuse.com/mdn-http_headers_content-security-policy_prefetch-src
-[CSP Level 3 reference]: https://www.w3.org/TR/2024/WD-CSP3-20240424/#directive-prefetch-src
 [CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240424/
 [link rel=prefetch]: https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/rel/prefetch
 [link rel=prerender]: https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/rel/prerender
