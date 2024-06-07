@@ -74,11 +74,13 @@ See [[ ABNF: serialized-source-list ]]
 
 ## References
 
+* [CSP Level 2 reference]
 * [CSP Level 3 reference]
 * [MDN Web Docs reference]
 * [Can I use `form-action`?]
 
 [Can I use `form-action`?]: https://caniuse.com/mdn-http_headers_content-security-policy_form-action
+[CSP Level 2 reference]: https://www.w3.org/TR/CSP2/#directive-form-action
 [CSP Level 3 reference]: https://www.w3.org/TR/2024/WD-CSP3-20240424/#directive-form-action
 [CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240424/
 [MDN Web Docs reference]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/form-action
