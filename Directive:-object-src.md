@@ -2,7 +2,7 @@
 
 The `object-src` directive specifies valid sources for the <[object]>, <[embed]>, and <[applet]> elements.
 
-> [!NOTE]
+> [!CAUTION]
 > Elements controlled by `object-src` are perhaps coincidentally considered legacy HTML elements and aren't receiving new standardized features (such as the security attributes sandbox or allow for <[iframe]>). Therefore it is recommended to restrict this by explicitly setting `object-src 'none'`.
 
 **Affects:** <[object]>; <[embed]>; <[applet]>
