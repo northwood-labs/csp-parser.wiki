@@ -1,6 +1,6 @@
 ### Legend
 
-* :test_tube: Experimental; limited support
+* :test_tube: Experimental, with limited support
 * :warning: Important notes on usage
 * :no_entry_sign: Deprecated or obsolete
 
