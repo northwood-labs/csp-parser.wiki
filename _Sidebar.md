@@ -18,6 +18,7 @@
 * [[ img-src | Directive: img-src ]]
 * [[ manifest-src | Directive: manifest-src ]]
 * [[ media-src | Directive: media-src ]]
+* [[ navigate-to | Directive: navigate-to ]] :no_entry_sign:
 * [[ object-src | Directive: object-src ]]
 * [[ plugin-types | Directive: plugin-types ]] :no_entry_sign:
 * [[ prefetch-src | Directive: prefetch-src ]] :no_entry_sign:
