@@ -1,6 +1,7 @@
 ### Legend
 
 * :test_tube: Experimental; limited support
+* :warning: Important notes on usage
 * :no_entry_sign: Deprecated or obsolete
 
 ### Directives
@@ -24,7 +25,7 @@
 * [[ prefetch-src | Directive: prefetch-src ]] :no_entry_sign:
 * [[ referrer | Directive: referrer ]] :no_entry_sign:
 * [[ report-to | Directive: report-to ]] :test_tube:
-* [[ report-uri | Directive: report-uri ]] :no_entry_sign:
+* [[ report-uri | Directive: report-uri ]] :warning:
 * [[ require-trusted-types-for | Directive: require-trusted-types-for ]] :test_tube:
 * [[ sandbox | Directive: sandbox ]]
 * [[ script-src-attr | Directive: script-src-attr ]]
