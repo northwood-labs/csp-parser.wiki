@@ -49,6 +49,10 @@ prefetch-src https:
 
 ## Possible errors
 
+> [ERROR] directive `prefetch-src` was experimental in CSP3, but should now be removed from CSP policies
+
+At present, `prefetch-src` is not part of any CSP specification and should be removed.
+
 > [ERROR] directive `prefetch-src` has an invalid value
 
 Possible allowed values for `prefetch-src` are:
