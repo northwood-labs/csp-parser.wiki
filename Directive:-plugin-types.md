@@ -26,17 +26,27 @@ Required reading:
 
 ## Usage examples
 
-Accepts one or more schemes or hosts, the `'self'` keyword, or the `'none'` keyword.
+Accepts one or more [media types][iana-media-types].
 
 ```formatted
+plugin-types application/pdf application/x-shockwave-flash
 ```
 
 ## Fallbacks
 
-:x: `base-uri` **does not** fallback to `default-src`.
+:x: `plugin-types` **does not** fallback to `default-src`.
 
 ## Possible errors
 
+> [ERROR] directive `plugin-types` is obsolete; remove this directive from the policy
+
+If `plugin-types` is part of the CSP policy, this error will be returned _no matter what_. Resolve this by removing the `plugin-types` directive from the CSP policy.
+
+> [ERROR] directive `plugin-types` has an invalid value
+
+The `plugin-types` directive allowed only _real_ media types (née mime types). The official list of media types is provided by the [IANA][iana-media-types]. While the specific _values_ are not evaluated, the type (e.g., `application`, `text`, `video`) is evaluated as one of the official types, and the sub-type (e.g., `pdf`, `plain`, `m4v`) is evaluated against a regular expression of allowable characters.
+
+In this case, the media type(s) used for the `plugin-types` directive contains one or more of these errors. Check for misspellings or wildcard (`*`) characters.
 
 ## For developers
 
@@ -59,6 +69,7 @@ None. Removed in CSP Level 3.
 [CSP Level 2 reference]: https://www.w3.org/TR/CSP2/#directive-plugin-types
 [CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240424/
 [embed]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/embed
+[iana-media-types]: https://www.iana.org/assignments/media-types/media-types.xhtml
 [MDN Web Docs reference]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/plugin-types
 [npapi]: https://en.wikipedia.org/wiki/NPAPI
 [object]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/object
