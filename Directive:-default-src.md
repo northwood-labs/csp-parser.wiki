@@ -51,7 +51,7 @@ Possible allowed values for `child-src` are:
 
 1. `'none'`
 1. A scheme like `https:`
-1. A host like `example.com`
+1. A host like `example.com` ([internationalized domain names] are not permitted and must be converted to [punycode] first)
 1. A keyword like `'self'`
 1. A nonce
 1. A `sha256` hash
@@ -86,3 +86,5 @@ See [[ ABNF: serialized-source-list ]]
 [CSP Level 3 reference]: https://www.w3.org/TR/2024/WD-CSP3-20240424/#directive-default-src
 [CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240424/
 [MDN Web Docs reference]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/default-src
+[internationalized domain names]: https://en.wikipedia.org/wiki/Internationalized_domain_name
+[punycode]: https://en.wikipedia.org/wiki/Punycode

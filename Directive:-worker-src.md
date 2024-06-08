@@ -55,7 +55,7 @@ Possible allowed values for `worker-src` are:
 
 1. `'none'`
 1. A scheme like `https:`
-1. A host like `example.com`
+1. A host like `example.com` ([internationalized domain names] are not permitted and must be converted to [punycode] first)
 1. A keyword like `'self'`
 1. A nonce (although this is highly unusual)
 1. A `sha256` hash (although this is highly unusual)
@@ -96,3 +96,5 @@ See [[ ABNF: serialized-source-list ]]
 [Web Workers]: https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers
 [Worker]: https://developer.mozilla.org/en-US/docs/Web/API/Worker
 [Using web workers with CSP]: https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers#content_security_policy
+[internationalized domain names]: https://en.wikipedia.org/wiki/Internationalized_domain_name
+[punycode]: https://en.wikipedia.org/wiki/Punycode

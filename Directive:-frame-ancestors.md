@@ -60,7 +60,7 @@ Possible allowed values for `frame-ancestors` are:
 
 1. `'none'`
 1. A scheme like `https:`
-1. A host like `example.com`
+1. A host like `example.com` ([internationalized domain names] are not permitted and must be converted to [punycode] first)
 1. A keyword like `'self'`
 1. A nonce (although this is highly unusual)
 1. A `sha256` hash (although this is highly unusual)
@@ -104,3 +104,5 @@ See [[ ABNF: serialized-source-list ]]
 [object]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/object
 [UI Redressing attacks]: https://www.w3.org/TR/UISecurity/
 [X-Frame-Options]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options
+[internationalized domain names]: https://en.wikipedia.org/wiki/Internationalized_domain_name
+[punycode]: https://en.wikipedia.org/wiki/Punycode
