@@ -1,17 +1,23 @@
 ## Overview
 
-The `frame-ancestors` directive specifies valid parents that may embed a page using <[frame]>, <[iframe]>, <[object]>, or <[embed]>.
+The `frame-ancestors` directive specifies valid parents that may embed a page using <[frame]>, <[iframe]>, <[object]>, or <[embed]>. Resources can use this directive to avoid many [UI Redressing attacks] by avoiding being embedded into potentially hostile contexts. Sites can use this to avoid [click-jacking] attacks, by ensuring that their content is not embedded into other sites.
 
 > [!NOTE]
 > `frame-ancestors` allows you to specify what parent source may embed a page. This differs from [[ frame-src | Directive: frame-src ]], which allows you to specify where iframes in a page may be loaded from.
 
-Setting this directive to `'none'` is similar to `X-Frame-Options: deny` (which is also supported in older browsers).
+In order for this to be most effective across a large swath of newer and older browsers, use this together with the [X-Frame-Options] header.
+
+| X-Frame-Options | frame-ancestors |
+|-----------------|-----------------|
+| `DENY`          | `'none'`        |
+| `SAMEORIGIN`    | `'self'`        |
 
 **Affects:** <[frame]>; <[iframe]>; <[object]>; <[embed]>
 
 Required reading:
 
 * [Can I use `frame-ancestors`?]
+* [Can I use `X-FRAME-OPTIONS`?]
 * [MDN Web Docs reference]
 
 ## Usage examples
@@ -83,8 +89,11 @@ See [[ ABNF: serialized-source-list ]]
 * [CSP Level 3 reference]
 * [MDN Web Docs reference]
 * [Can I use `frame-ancestors`?]
+* [Can I use `X-FRAME-OPTIONS`?]
 
 [Can I use `frame-ancestors`?]: https://caniuse.com/mdn-http_headers_content-security-policy_frame-ancestors
+[Can I use `X-FRAME-OPTIONS`?]: https://caniuse.com/x-frame-options
+[click-jacking]: https://developer.mozilla.org/en-US/docs/Web/Security/Types_of_attacks#click-jacking
 [CSP Level 2 reference]: https://www.w3.org/TR/CSP2/#directive-frame-ancestors
 [CSP Level 3 reference]: https://www.w3.org/TR/2024/WD-CSP3-20240424/#directive-frame-ancestors
 [CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240424/
@@ -93,3 +102,5 @@ See [[ ABNF: serialized-source-list ]]
 [iframe]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe
 [MDN Web Docs reference]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/frame-ancestors
 [object]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/object
+[UI Redressing attacks]: https://www.w3.org/TR/UISecurity/
+[X-Frame-Options]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options
