@@ -86,7 +86,7 @@ See [RFC 9110] § 5.6.2
 
 ### Type
 
-* [uri-reference](https://datatracker.ietf.org/doc/html/rfc3986#section-4.1) in [RFC 3986] § 4.1
+* [token](https://datatracker.ietf.org/doc/html/rfc9110#section-5.6.2) in [RFC 9110] § 5.6.2
 
 ## References
 
@@ -100,7 +100,6 @@ See [RFC 9110] § 5.6.2
 [CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240424/
 [MDN Web Docs reference]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/report-to
 [Reporting-Endpoints]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Reporting-Endpoints
-[RFC 3986]: https://datatracker.ietf.org/doc/html/rfc3986
 [RFC 9110]: https://datatracker.ietf.org/doc/html/rfc9110#section-5.6.2
 [URL parser]: https://github.com/nlnwa/whatwg-url
 [WHATWG URL Living Standard]: https://url.spec.whatwg.org
