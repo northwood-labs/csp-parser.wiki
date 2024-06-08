@@ -4,9 +4,6 @@ The `worker-src` directive specifies valid sources for [Worker], [SharedWorker],
 
 **Affects:** [Web Workers] — [Worker], [SharedWorker], and [ServiceWorker]
 
-> [!NOTE]
-> Web Worker management should use [[ worker-src | Directive: worker-src]] for better control.
-
 Required reading:
 
 * [Can I use `worker-src`?]
