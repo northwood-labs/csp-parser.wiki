@@ -19,7 +19,7 @@ report-uri https://ryanparman.report-uri.com/r/d/csp/wizard
 ```
 
 ```formatted
-report-uri https://ryanparman.report-uri.com/r/d/csp/wizard wss://ryanparman.report-uri.com/r/d/csp/wizard
+report-uri https://ryanparman.report-uri.com/r/d/csp/wizard wss://example.org
 ```
 
 ## Fallbacks
@@ -28,18 +28,9 @@ report-uri https://ryanparman.report-uri.com/r/d/csp/wizard wss://ryanparman.rep
 
 ## Possible errors
 
-> [ERROR] directive `report-uri` has an invalid value
+> [WARN] directive `report-uri` is valid in CSP2, but will be deprecated in CSP3
 
-Possible allowed values for `report-uri` are:
-
-1. `'none'`
-1. A scheme like `https:`
-1. A host like `example.com`
-1. A keyword like `'self'`
-1. A nonce (although this is highly unusual)
-1. A `sha256` hash (although this is highly unusual)
-
-This error message means that the value does not match expected/correct patterns for any of these types.
+If `report-uri` is part of the CSP policy, this warning will be returned _no matter what_. A "warning" is not an "error", as it is informational and intended for you to watch carefully. Once support for `report-to` reaches widespread adoption, this will become an error.
 
 ## For developers
 
