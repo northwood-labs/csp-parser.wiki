@@ -24,8 +24,9 @@ relative-part = "//" authority path-abempty
               / path-empty
 ```
 
-Instead of following [RFC 3986], we use a URL parser that aligns with the [URL Living Standard] ([2023-05-24 snapshot](https://url.spec.whatwg.org/commit-snapshots/eee49fdf4f99d59f717cbeb0bce29fda930196d4/)).
+Instead of following [RFC 3986], we use a [URL parser] which aligns with the [WHATWG URL Living Standard] ([2023-05-24 snapshot](https://url.spec.whatwg.org/commit-snapshots/eee49fdf4f99d59f717cbeb0bce29fda930196d4/)), which is itself meant to supersede older URL specifications.
 
 [Appendix B]: https://datatracker.ietf.org/doc/html/rfc3986#appendix-B
 [RFC 3986]: https://datatracker.ietf.org/doc/html/rfc3986#section-4.1
-[URL Living Standard]: https://url.spec.whatwg.org
+[URL parser]: https://github.com/nlnwa/whatwg-url
+[WHATWG URL Living Standard]: https://url.spec.whatwg.org
