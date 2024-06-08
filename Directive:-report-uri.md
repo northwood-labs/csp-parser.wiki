@@ -2,7 +2,7 @@
 
 The `report-uri` directive instructs the user agent to report attempts to violate the Content Security Policy. These violation reports consist of JSON documents sent via an HTTP POST request to the specified URI.
 
-> [!NOTE]
+> [!WARNING]
 > In [CSP Level 3][CSP3], the `report-uri` directive is deprecated in favor or [[ report-to | Directive: report-to ]] which has a _different syntax_. Not all browsers support `report-to` yet, so we recommend using BOTH until browser support for `report-to` improves.
 
 Required reading:
