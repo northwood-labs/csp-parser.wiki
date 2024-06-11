@@ -19,6 +19,8 @@ Reporting-Endpoints: csp-endpoint="https://example.com/csp-reports",
 ## References
 
 * [MDN Web Docs reference]
+* [Reporting API]
 
-[MDN Web Docs reference]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Reporting-Endpoints
 [Cross-Origin-Opener-Policy]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Cross-Origin-Opener-Policy
+[MDN Web Docs reference]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Reporting-Endpoints
+[Reporting API]: https://w3c.github.io/reporting/
