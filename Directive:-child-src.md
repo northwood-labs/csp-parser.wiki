@@ -1,11 +1,13 @@
 ## Overview
 
+> [!CAUTION]
+> **Obsolete:** This feature is no longer recommended. While the specification doesn't use the word _deprecated_, you are strongly advised to use [[ worker-src | Directive: worker-src]] for Web Worker management, and [[ frame-src | Directive: frame-src]] for nested browsing contexts (e.g., [frame] and [iframe]).
+>
+> Support for both modern directives has been available for many years, so we've changed this from a :warning: Warning to an :no_entry_sign: Error.
+
 The `child-src` directive governs the creation of nested browsing contexts (e.g., [frame] and [iframe]) as well as `Worker` execution contexts.
 
 **Affects:** <[frame]> and <[iframe]> elements; [Web Workers] (in some browsers).
-
-> [!CAUTION]
-> **Obsolete:** This feature is no longer recommended. While the specification doesn't use the word _deprecated_, you are strongly advised to use [[ worker-src | Directive: worker-src]] for Web Worker management, and [[ frame-src | Directive: frame-src]] for nested browsing contexts (e.g., [frame] and [iframe]). Support for both modern directives has been available for many years, so we've changed this from a :warning: Warning to an :no_entry_sign: Error.
 
 Required reading:
 
