@@ -51,9 +51,9 @@ child-src https:
 
 ## Possible errors
 
-> [WARN] recommend to avoid directive `child-src`; use `frame-src` and/or `worker-src` instead
+> [ERROR] directive `child-src` is deprecated; use `frame-src` and/or `worker-src` instead
 
-If `child-src` is part of the CSP policy, this warning will be returned _no matter what_. A "warning" is not an "error", as it is informational and intended for you to watch carefully. Once support for `frame-src` and `worker-src` reaches widespread adoption, this will become an error.
+If `child-src` is part of the CSP policy, this warning will be returned _no matter what_. Usage of `child-src` should be replaced with `frame-src` for <[frame]> and <[iframe]>, and `worker-src` for usage of [Web Workers].
 
 > [ERROR] directive `child-src` has an invalid value
 
