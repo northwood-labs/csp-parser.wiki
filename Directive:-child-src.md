@@ -4,8 +4,8 @@ The `child-src` directive governs the creation of nested browsing contexts (e.g.
 
 **Affects:** <[frame]> and <[iframe]> elements; [Web Workers] (in some browsers).
 
-> [!NOTE]
-> Web Worker management should use [[ worker-src | Directive: worker-src]] for better control.
+> [!WARNING]
+> While the specification doesn't use the word _deprecated_, you are strongly advised to use [[ worker-src | Directive: worker-src]] for Web Worker management, and [[ frame-src | Directive: frame-src]] for nested browsing contexts (e.g., [frame] and [iframe]).
 
 Required reading:
 
@@ -48,6 +48,10 @@ child-src https:
   * [[ child-src | Directive: child-src ]]
 
 ## Possible errors
+
+> [WARN] recommend to avoid directive `child-src`; use `frame-src` and/or `worker-src` instead
+
+If `child-src` is part of the CSP policy, this warning will be returned _no matter what_. A "warning" is not an "error", as it is informational and intended for you to watch carefully. Once support for `frame-src` and `worker-src` reaches widespread adoption, this will become an error.
 
 > [ERROR] directive `child-src` has an invalid value
 
