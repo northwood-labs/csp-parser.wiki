@@ -1,6 +1,6 @@
 ## Overview
 
-The `Content-Security-Policy` HTTP response header  allows website administrators to control resources the user agent is allowed to load for a given page. It will _enforce_ the policy, and send reports back to the URLs defined with the [[ report-uri | Directive: report-uri ]] or [[ report-to | Directive: report-to ]] directives. This helps guard against cross-site scripting attacks ([Cross-site scripting]).
+The `Content-Security-Policy` HTTP response header allows website administrators to control resources the user agent is allowed to load for a given page. It will _enforce_ the policy, and send reports back to the URLs defined with the [[ report-uri | Directive: report-uri ]] or [[ report-to | Directive: report-to ]] directives. This helps guard against cross-site scripting attacks ([Cross-site scripting]).
 
 See [Content Security Policy (CSP)] for more information.
 
