@@ -39,6 +39,37 @@
 * [[ webrtc | Directive: webrtc ]]
 * [[ worker-src | Directive: worker-src ]]
 
+### Errors
+
+* [[ CSP-0001 | Error: CSP-0001 ]]
+* [[ CSP-0002 | Error: CSP-0002 ]]
+* [[ CSP-0100 | Error: CSP-0100 ]]
+* [[ CSP-0200 | Error: CSP-0200 ]]
+* [[ CSP-0300 | Error: CSP-0300 ]]
+* [[ CSP-0400 | Error: CSP-0400 ]]
+* [[ CSP-0401 | Error: CSP-0401 ]]
+* [[ CSP-0402 | Error: CSP-0402 ]]
+* [[ CSP-0403 | Error: CSP-0403 ]]
+* [[ CSP-0501 | Error: CSP-0501 ]]
+* [[ CSP-0502 | Error: CSP-0502 ]]
+* [[ CSP-0510 | Error: CSP-0510 ]]
+* [[ CSP-0511 | Error: CSP-0511 ]]
+* [[ CSP-0512 | Error: CSP-0512 ]]
+* [[ CSP-0513 | Error: CSP-0513 ]]
+* [[ CSP-0514 | Error: CSP-0514 ]]
+* [[ CSP-0515 | Error: CSP-0515 ]]
+* [[ CSP-0516 | Error: CSP-0516 ]]
+* [[ CSP-0517 | Error: CSP-0517 ]]
+* [[ CSP-0600 | Error: CSP-0600 ]]
+* [[ CSP-0601 | Error: CSP-0601 ]]
+* [[ CSP-0700 | Error: CSP-0700 ]]
+* [[ CSP-0801 | Error: CSP-0801 ]]
+* [[ CSP-0802 | Error: CSP-0802 ]]
+* [[ CSP-0803 | Error: CSP-0803 ]]
+* [[ CSP-0804 | Error: CSP-0804 ]]
+* [[ CSP-0805 | Error: CSP-0805 ]]
+* [[ CSP-0901 | Error: CSP-0901 ]]
+
 ### Headers
 
 * [[ Content-Security-Policy | Header: Content-Security-Policy ]]
