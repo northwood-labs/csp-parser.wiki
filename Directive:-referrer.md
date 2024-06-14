@@ -24,6 +24,6 @@ Required reading:
 * [Can I use `referrer`?]
 
 [Can I use `referrer`?]: https://caniuse.com/mdn-http_headers_content-security-policy_referrer
-[CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240424/
+[CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240613/
 [MDN Web Docs reference]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/referrer
 [Referrer-Policy]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referrer-Policy

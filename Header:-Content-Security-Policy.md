@@ -13,5 +13,5 @@ See [Content Security Policy (CSP)] for more information.
 [Content Security Policy (CSP)]: https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP
 [Cross-site scripting]: https://developer.mozilla.org/en-US/docs/Glossary/Cross-site_scripting
 [CSP Level 2 reference]: https://www.w3.org/TR/CSP2/
-[CSP Level 3 reference]: https://www.w3.org/TR/2024/WD-CSP3-20240424/
+[CSP Level 3 reference]: https://www.w3.org/TR/2024/WD-CSP3-20240613/
 [MDN Web Docs reference]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy

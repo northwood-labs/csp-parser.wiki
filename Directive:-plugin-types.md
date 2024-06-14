@@ -60,7 +60,7 @@ None. Removed in CSP Level 3.
 [applet]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/applet
 [Can I use `plugin-types`?]: https://caniuse.com/mdn-http_headers_content-security-policy_plugin-types
 [CSP Level 2 reference]: https://www.w3.org/TR/CSP2/#directive-plugin-types
-[CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240424/
+[CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240613/
 [embed]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/embed
 [iana-media-types]: https://www.iana.org/assignments/media-types/media-types.xhtml
 [MDN Web Docs reference]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/plugin-types

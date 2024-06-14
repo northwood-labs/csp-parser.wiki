@@ -1,8 +1,8 @@
 ## Overview
 
-Many [directives](https://www.w3.org/TR/2024/WD-CSP3-20240424/#directives)' [value](https://www.w3.org/TR/2024/WD-CSP3-20240424/#directive-value) consist of **source lists**: [sets](https://infra.spec.whatwg.org/#ordered-set) of [strings](https://infra.spec.whatwg.org/#string) which identify content that can be fetched and potentially embedded or executed. Each [string](https://infra.spec.whatwg.org/#string) represents one of the following types of **source expression**:
+Many [directives](https://www.w3.org/TR/2024/WD-CSP3-20240613/#directives)' [value](https://www.w3.org/TR/2024/WD-CSP3-20240613/#directive-value) consist of **source lists**: [sets](https://infra.spec.whatwg.org/#ordered-set) of [strings](https://infra.spec.whatwg.org/#string) which identify content that can be fetched and potentially embedded or executed. Each [string](https://infra.spec.whatwg.org/#string) represents one of the following types of **source expression**:
 
-1. Keywords such as ['none'](https://www.w3.org/TR/2024/WD-CSP3-20240424/#grammardef-none) and ['self'](https://www.w3.org/TR/2024/WD-CSP3-20240424/#grammardef-self) (which match nothing and the current URL’s origin, respectively)
+1. Keywords such as ['none'](https://www.w3.org/TR/2024/WD-CSP3-20240613/#grammardef-none) and ['self'](https://www.w3.org/TR/2024/WD-CSP3-20240613/#grammardef-self) (which match nothing and the current URL’s origin, respectively)
 1. Serialized URLs such as `https://example.com/path/to/file.js` (which matches a specific file) or `https://example.com/` (which matches everything on that origin)
 1. Schemes such as `https:` (which matches any resource having the specified scheme)
 1. Hosts such as `example.com` (which matches any resource on the host, regardless of scheme) or `*.example.com` (which matches any resource on the host’s subdomains (and any of its subdomains' subdomains, and so on))
@@ -44,4 +44,4 @@ hash-source    = "'" hash-algorithm "-" base64-value "'"
 hash-algorithm = "sha256" / "sha384" / "sha512"
 ```
 
-[CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240424/
+[CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240613/

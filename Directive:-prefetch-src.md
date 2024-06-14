@@ -29,7 +29,7 @@ Required reading:
 * [Can I use `prefetch-src`?]
 
 [Can I use `prefetch-src`?]: https://caniuse.com/mdn-http_headers_content-security-policy_prefetch-src
-[CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240424/
+[CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240613/
 [link rel=prefetch]: https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/rel/prefetch
 [link rel=prerender]: https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/rel/prerender
 [MDN Web Docs reference]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/prefetch-src

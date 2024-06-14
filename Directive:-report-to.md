@@ -69,8 +69,8 @@ See [RFC 9110] § 5.6.2
 * [Reporting-Endpoints]
 
 [Can I use `report-to`?]: https://caniuse.com/mdn-http_headers_content-security-policy_report-to
-[CSP Level 3 reference]: https://www.w3.org/TR/2024/WD-CSP3-20240424/#directive-report-to
-[CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240424/
+[CSP Level 3 reference]: https://www.w3.org/TR/2024/WD-CSP3-20240613/#directive-report-to
+[CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240613/
 [MDN Web Docs reference]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/report-to
 [Reporting-Endpoints]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Reporting-Endpoints
 [RFC 9110]: https://datatracker.ietf.org/doc/html/rfc9110#section-5.6.2

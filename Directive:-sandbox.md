@@ -86,8 +86,8 @@ See [RFC 9110] § 5.6.2
 
 [Can I use `sandbox`?]: https://caniuse.com/mdn-http_headers_content-security-policy_sandbox
 [CSP Level 2 reference]: https://www.w3.org/TR/CSP2/#directive-sandbox
-[CSP Level 3 reference]: https://www.w3.org/TR/2024/WD-CSP3-20240424/#directive-sandbox
-[CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240424/
+[CSP Level 3 reference]: https://www.w3.org/TR/2024/WD-CSP3-20240613/#directive-sandbox
+[CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240613/
 [HTML Living Specification]: https://html.spec.whatwg.org/multipage/
 [iframe sandbox]: https://developer.mozilla.orghttps://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe#sandbox
 [MDN Web Docs reference]: https://developer.mozilla.orghttps://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/sandbox

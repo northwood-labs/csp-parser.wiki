@@ -36,7 +36,7 @@ directive-value = "'allow'" / "'block'"
 <!-- * [Can I use webrtc?] -->
 <!-- * [MDN Web Docs reference] -->
 
-[CSP Level 3 reference]: https://www.w3.org/TR/2024/WD-CSP3-20240424/#directive-webrtc
-[CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240424/
+[CSP Level 3 reference]: https://www.w3.org/TR/2024/WD-CSP3-20240613/#directive-webrtc
+[CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240613/
 <!-- [Can I use webrtc?]: https://caniuse.com/mdn-http_headers_content-security-policy_webrtc -->
 <!-- [MDN Web Docs reference]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/webrtc -->

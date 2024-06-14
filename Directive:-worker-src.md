@@ -65,7 +65,7 @@ See [[ ABNF: serialized-source-list ]]
 ### Type
 
 * [source-list](https://www.w3.org/TR/CSP2/#source_list) in CSP2
-* [serialized-source-list](https://www.w3.org/TR/2024/WD-CSP3-20240424/#grammardef-serialized-source-list) in CSP3
+* [serialized-source-list](https://www.w3.org/TR/2024/WD-CSP3-20240613/#grammardef-serialized-source-list) in CSP3
 
 ## References
 
@@ -77,8 +77,8 @@ See [[ ABNF: serialized-source-list ]]
 
 [Can I use `worker-src`?]: https://caniuse.com/mdn-http_headers_content-security-policy_worker-src
 [CSP Level 2 reference]: https://www.w3.org/TR/CSP2/#directive-worker-src
-[CSP Level 3 reference]: https://www.w3.org/TR/2024/WD-CSP3-20240424/#directive-worker-src
-[CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240424/
+[CSP Level 3 reference]: https://www.w3.org/TR/2024/WD-CSP3-20240613/#directive-worker-src
+[CSP3]: https://www.w3.org/TR/2024/WD-CSP3-20240613/
 [MDN Web Docs reference]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/worker-src
 [ServiceWorker]: https://developer.mozilla.org/en-US/docs/Web/API/ServiceWorker
 [SharedWorker]: https://developer.mozilla.org/en-US/docs/Web/API/SharedWorker
