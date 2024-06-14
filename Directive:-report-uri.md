@@ -28,6 +28,10 @@ report-uri https://ryanparman.report-uri.com/r/d/csp/wizard wss://example.org
 
 ## Possible errors
 
+* [[ CSP-0400 | Error: CSP-0400 ]] — [ERROR] directive `%s` has an invalid value `%s`
+* [[ CSP-0401 | Error: CSP-0401 ]] — [ERROR] directive `%s`: could not parse as a URL: `%s`
+* [[ CSP-0402 | Error: CSP-0402 ]] — [ERROR] directive `%s`: URL `%s` is missing a SCHEME, which is required
+* [[ CSP-0403 | Error: CSP-0403 ]] — [ERROR] directive `%s`: URL `%s` includes a FRAGMENT, which is disallowed
 * [[ CSP-0805 | Error: CSP-0805 ]] — [WARN] directive `report-uri` is valid in CSP2, but will be deprecated in CSP3
 
 ## For developers
