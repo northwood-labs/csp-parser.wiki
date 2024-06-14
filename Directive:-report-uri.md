@@ -28,9 +28,7 @@ report-uri https://ryanparman.report-uri.com/r/d/csp/wizard wss://example.org
 
 ## Possible errors
 
-> [WARN] directive `report-uri` is valid in CSP2, but will be deprecated in CSP3
-
-If `report-uri` is part of the CSP policy, this warning will be returned _no matter what_. A "warning" is not an "error", as it is informational and intended for you to watch carefully. Once support for `report-to` reaches widespread adoption, this will become an error.
+* [[ CSP-0805 | Error: CSP-0805 ]] — [WARN] directive `report-uri` is valid in CSP2, but will be deprecated in CSP3
 
 ## For developers
 
