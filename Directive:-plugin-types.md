@@ -38,13 +38,8 @@ plugin-types application/pdf application/x-shockwave-flash
 
 ## Possible errors
 
-> [ERROR] directive `plugin-types` has an invalid value
-
-See [[ CSP-0300 | Error: CSP-0300 ]] for an explanation of this issue.
-
-> [ERROR] directive `plugin-types` is obsolete; remove this directive from the policy
-
-See [[ CSP-0804 | Error: CSP-0804 ]] for an explanation of this issue.
+* [[ CSP-0300 | Error: CSP-0300 ]] — [ERROR] directive `%s` has an invalid value `%s`
+* [[ CSP-0804 | Error: CSP-0804 ]] — [ERROR] directive `plugin-types` is obsolete; remove this directive from the policy
 
 ## For developers
 

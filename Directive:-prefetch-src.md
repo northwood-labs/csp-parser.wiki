@@ -21,9 +21,7 @@ Required reading:
 
 ## Possible errors
 
-> [ERROR] directive `prefetch-src` was experimental in CSP3, but should now be removed from CSP policies
-
-At present, `prefetch-src` is not part of any CSP specification and should be removed.
+* [[ CSP-0803 | Error: CSP-0803 ]] — [ERROR] directive `%s` was experimental in CSP3, but should now be removed from CSP policies
 
 ## References
 

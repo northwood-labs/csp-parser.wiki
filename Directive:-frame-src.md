@@ -50,9 +50,7 @@ frame-src https:
 
 ## Possible errors
 
-> [ERROR] directive `frame-src` has an invalid value
-
-See [[ CSP-0100 | Error: CSP-0100 ]] for an explanation of this issue.
+* [[ CSP-0100 | Error: CSP-0100 ]] — [ERROR] directive `%s` has an invalid value `%s`
 
 ## For developers
 
