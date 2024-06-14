@@ -8,7 +8,7 @@ This error is presented when the `reporting-uri` URL includes a _fragment_ (e.g.
 
 ## Directives which may trigger this error
 
-* [[ report-url | Directive: report-url ]]
+* [[ report-uri | Directive: report-uri ]]
 
 [URL parser]: https://github.com/nlnwa/whatwg-url
 [WHATWG URL Living Standard]: https://url.spec.whatwg.org
