@@ -35,39 +35,41 @@ report-to csp-endpoint
 
 **This evaluates both the `Reporting-Endpoints` header alongside the `report-to` directive.**
 
-> [ERROR] directive `report-to` may only have a single value
+* [[ CSP-0501 | Error: CSP-0501 ]] — [ERROR] directive `report-to` may only have a single value
 
 Although the `report-uri` directive accepted multiple endpoints, the `report-to` directive may only reference a single identifier from the `Reporting-Endpoints` header. If there is more than one, then this error will occur.
 
-> [ERROR] directive `report-to` refers to undefined reporting endpoint
+* [[ CSP-0502 | Error: CSP-0502 ]] — [ERROR] directive `%s` refers to undefined reporting endpoint `%s`
 
 The `report-to` directive MUST reference an identifier from the `Reporting-Endpoints` header. If the name was misspelled, or was a URL instead of a name, this error will occur.
 
-> [ERROR] token-pair `%s` does not contain an `=` character
+* [[ CSP-0510 | Error: CSP-0510 ]] — [ERROR] token-pair `%s` does not contain an `=` character
 
 The `Reporting-Endpoints` header SHOULD return one or more `{endpoint-name}="{URL}"` pairs. This error means that there was a response value that was not a pairing with `=` as a delimiter.
 
-> [ERROR] token-pair `%s` is missing either a key or value
+* [[ CSP-0511 | Error: CSP-0511 ]] — [ERROR] `%s` appears to be missing a comma between token-pairs
+
+* [[ CSP-0512 | Error: CSP-0512 ]] — [ERROR] token-pair `%s` is missing either a key or value
 
 This means that either the left or right side of the `=` sign is empty. There will be an additional error message containing more specific information.
 
-> [ERROR] token-pair `%s` is missing a key
+* [[ CSP-0513 | Error: CSP-0513 ]] — [ERROR] token-pair `%s` is missing a key
 
 As clarification of the previous error, this means that the key/name (left) side of the `=` symbol is blank.
 
-> [ERROR] token-pair `%s` is missing a URL
-
-As clarification of the previous error, this means that the URL (right) side of the `=` symbol is blank.
-
-> [ERROR] token-pair `%s` has a key with invalid characters
+* [[ CSP-0514 | Error: CSP-0514 ]] — [ERROR] token-pair `%s` has a key with invalid characters
 
 This means that the key/name (left) side of the `=` symbol contains characters that are disallowed. Valid token characters are documented in [RFC 9110] § 5.6.2.
 
-> [ERROR] token-pair `%s` URL is not enclosed in double quotes
+* [[ CSP-0515 | Error: CSP-0515 ]] — [ERROR] token-pair `%s` is missing a URL
+
+As clarification of the previous error, this means that the URL (right) side of the `=` symbol is blank.
+
+* [[ CSP-0516 | Error: CSP-0516 ]] — [ERROR] token-pair `%s` URL is not enclosed in double quotes
 
 The `Reporting-Endpoints` header SHOULD return one or more `{endpoint-name}="{URL}"` pairs. This error means that the URL is not wrapped in double-quotes.
 
-> [ERROR] token-pair `%s` URL is not a valid URL
+* [[ CSP-0517 | Error: CSP-0517 ]] — [ERROR] token-pair `%s` URL is not a valid URL
 
 We use a [URL parser] which aligns with the [WHATWG URL Living Standard] ([2023-05-24 snapshot](https://url.spec.whatwg.org/commit-snapshots/eee49fdf4f99d59f717cbeb0bce29fda930196d4/)). We use this to validate that the URL is, in fact, a URL. If not, this error will be returned.
 
