@@ -38,13 +38,13 @@ plugin-types application/pdf application/x-shockwave-flash
 
 ## Possible errors
 
-> [ERROR] directive `plugin-types` is obsolete; remove this directive from the policy
-
-If `plugin-types` is part of the CSP policy, this error will be returned _no matter what_. Resolve this by removing the `plugin-types` directive from the CSP policy.
-
 > [ERROR] directive `plugin-types` has an invalid value
 
 See [[ CSP-0300 | Error: CSP-0300 ]] for an explanation of this issue.
+
+> [ERROR] directive `plugin-types` is obsolete; remove this directive from the policy
+
+See [[ CSP-0804 | Error: CSP-0804 ]] for an explanation of this issue.
 
 ## For developers
 
