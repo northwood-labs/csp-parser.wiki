@@ -36,13 +36,7 @@ report-to csp-endpoint
 **This evaluates both the `Reporting-Endpoints` header alongside the `report-to` directive.**
 
 * [[ CSP-0501 | Error: CSP-0501 ]] — [ERROR] directive `report-to` may only have a single value
-
-Although the `report-uri` directive accepted multiple endpoints, the `report-to` directive may only reference a single identifier from the `Reporting-Endpoints` header. If there is more than one, then this error will occur.
-
 * [[ CSP-0502 | Error: CSP-0502 ]] — [ERROR] directive `%s` refers to undefined reporting endpoint `%s`
-
-The `report-to` directive MUST reference an identifier from the `Reporting-Endpoints` header. If the name was misspelled, or was a URL instead of a name, this error will occur.
-
 * [[ CSP-0510 | Error: CSP-0510 ]] — [ERROR] token-pair `%s` does not contain an `=` character
 
 The `Reporting-Endpoints` header SHOULD return one or more `{endpoint-name}="{URL}"` pairs. This error means that there was a response value that was not a pairing with `=` as a delimiter.
