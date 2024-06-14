@@ -40,20 +40,9 @@ report-to csp-endpoint
 * [[ CSP-0510 | Error: CSP-0510 ]] — [ERROR] token-pair `%s` does not contain an `=` character
 * [[ CSP-0511 | Error: CSP-0511 ]] — [ERROR] `%s` appears to be missing a comma between token-pairs
 * [[ CSP-0512 | Error: CSP-0512 ]] — [ERROR] token-pair `%s` is missing either a key or value
-
-
 * [[ CSP-0513 | Error: CSP-0513 ]] — [ERROR] token-pair `%s` is missing a key
-
-As clarification of the previous error, this means that the key/name (left) side of the `=` symbol is blank.
-
 * [[ CSP-0514 | Error: CSP-0514 ]] — [ERROR] token-pair `%s` has a key with invalid characters
-
-This means that the key/name (left) side of the `=` symbol contains characters that are disallowed. Valid token characters are documented in [RFC 9110] § 5.6.2.
-
 * [[ CSP-0515 | Error: CSP-0515 ]] — [ERROR] token-pair `%s` is missing a URL
-
-As clarification of the previous error, this means that the URL (right) side of the `=` symbol is blank.
-
 * [[ CSP-0516 | Error: CSP-0516 ]] — [ERROR] token-pair `%s` URL is not enclosed in double quotes
 
 The `Reporting-Endpoints` header SHOULD return one or more `{endpoint-name}="{URL}"` pairs. This error means that the URL is not wrapped in double-quotes.
