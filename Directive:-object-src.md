@@ -53,16 +53,7 @@ object-src https:
 
 > [ERROR] directive `object-src` has an invalid value
 
-Possible allowed values for `object-src` are:
-
-1. `'none'`
-1. A scheme like `https:`
-1. A host like `example.com` ([internationalized domain names] are not permitted and must be converted to [punycode] first)
-1. A keyword like `'self'`
-1. A nonce (although this is highly unusual)
-1. A `sha256` hash (although this is highly unusual)
-
-This error message means that the value does not match expected/correct patterns for any of these types.
+See [[ CSP-0100 | Error: CSP-0100 ]] for an explanation of this issue.
 
 ## For developers
 
@@ -98,5 +89,3 @@ See [[ ABNF: serialized-source-list ]]
 [object]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/object
 [PDF format]: https://en.wikipedia.org/wiki/PDF
 [html-spec-plugins]: https://html.spec.whatwg.org/multipage/system-state.html#pdf-viewer-plugin-objects
-[internationalized domain names]: https://en.wikipedia.org/wiki/Internationalized_domain_name
-[punycode]: https://en.wikipedia.org/wiki/Punycode

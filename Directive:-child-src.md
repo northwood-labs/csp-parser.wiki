@@ -57,16 +57,7 @@ If `child-src` is part of the CSP policy, this warning will be returned _no matt
 
 > [ERROR] directive `child-src` has an invalid value
 
-Possible allowed values for `child-src` are:
-
-1. `'none'`
-1. A scheme like `https:`
-1. A host like `example.com` ([internationalized domain names] are not permitted and must be converted to [punycode] first)
-1. A keyword like `'self'`
-1. A nonce (although this is highly unusual)
-1. A `sha256` hash (although this is highly unusual)
-
-This error message means that the value does not match expected/correct patterns for any of these types.
+See [[ CSP-0100 | Error: CSP-0100 ]] for an explanation of this issue.
 
 ## For developers
 
@@ -99,5 +90,3 @@ See [[ ABNF: serialized-source-list ]]
 [iframe]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe
 [MDN Web Docs reference]: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/child-src
 [Web Workers]: https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers
-[internationalized domain names]: https://en.wikipedia.org/wiki/Internationalized_domain_name
-[punycode]: https://en.wikipedia.org/wiki/Punycode
