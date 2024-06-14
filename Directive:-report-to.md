@@ -38,14 +38,9 @@ report-to csp-endpoint
 * [[ CSP-0501 | Error: CSP-0501 ]] — [ERROR] directive `report-to` may only have a single value
 * [[ CSP-0502 | Error: CSP-0502 ]] — [ERROR] directive `%s` refers to undefined reporting endpoint `%s`
 * [[ CSP-0510 | Error: CSP-0510 ]] — [ERROR] token-pair `%s` does not contain an `=` character
-
-The `Reporting-Endpoints` header SHOULD return one or more `{endpoint-name}="{URL}"` pairs. This error means that there was a response value that was not a pairing with `=` as a delimiter.
-
 * [[ CSP-0511 | Error: CSP-0511 ]] — [ERROR] `%s` appears to be missing a comma between token-pairs
-
 * [[ CSP-0512 | Error: CSP-0512 ]] — [ERROR] token-pair `%s` is missing either a key or value
 
-This means that either the left or right side of the `=` sign is empty. There will be an additional error message containing more specific information.
 
 * [[ CSP-0513 | Error: CSP-0513 ]] — [ERROR] token-pair `%s` is missing a key
 
