@@ -43,9 +43,7 @@ base-uri https:
 
 ## Possible errors
 
-> [ERROR] directive `base-uri` has an invalid value [CSP-0100]
-
-See [[ CSP-0100 | Error: CSP-0100 ]] for an explanation of this issue.
+* [[ CSP-0100 | Error: CSP-0100 ]] — [ERROR] directive `%s` has an invalid value `%s`
 
 ## For developers
 
