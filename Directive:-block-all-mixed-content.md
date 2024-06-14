@@ -24,9 +24,7 @@ block-all-mixed-content
 
 ## Possible errors
 
-> [ERROR] directive `block-all-mixed-content` is obsolete; use `upgrade-insecure-requests` instead
-
-Remove `block-all-mixed-content` from your CSP policy. If your policy is missing `upgrade-insecure-requests`, you should add it.
+* [[ CSP-0801 | Error: CSP-0801 ]] — [ERROR] directive `block-all-mixed-content` is obsolete; use `upgrade-insecure-requests` instead
 
 ## References
 
