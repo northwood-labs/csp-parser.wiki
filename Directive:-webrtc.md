@@ -21,14 +21,6 @@ webrtc 'allow'
 * [[ CSP-0600 | Error: CSP-0600 ]] — [ERROR] directive `%s` has an invalid value `%s`
 * [[ CSP-0601 | Error: CSP-0601 ]] — [ERROR] directive `webrtc` may only have a single value
 
-> [ERROR] directive `webrtc` may only have a single value [CSP-0601]
-
-This error occurs when the `webrtc` directive has multiple values.
-
-> [ERROR] directive `webrtc` has an invalid value [CSP-0600]
-
-This error occurs when the `webrtc` directive has a value that is not literally `'allow'` or `'block'` (with single quotes).
-
 ## For developers
 
 ### ABNF ([CSP3])
