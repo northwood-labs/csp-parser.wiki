@@ -56,7 +56,7 @@ frame-ancestors https:
 
 > [ERROR] directive `frame-ancestors` has an invalid value
 
-See [[ CSP-0100 | Error: CSP-0100 ]] for an explanation of this issue.
+See [[ CSP-0200 | Error: CSP-0200 ]] for an explanation of this issue.
 
 ## For developers
 
