@@ -1,6 +1,6 @@
 ## Overview
 
-> [ERROR] directive %s has an invalid value %s [CSP-0200]
+> [ERROR] directive `%s` has an invalid value `%s` [CSP-0200]
 
 For directives which are classified as _ancestor expressions_, they allow the following types of values:
 
